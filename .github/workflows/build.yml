@@ -1,3 +1,4 @@
+# GourdyGui build workflow
 name: Build GourdyGui BETA
 
 on:
