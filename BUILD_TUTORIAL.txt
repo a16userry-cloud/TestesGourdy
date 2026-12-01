@@ -1,0 +1,23 @@
+COMO TRANSFORMAR O GOURDYGUI BETA EM .GEODE
+
+Explicação bem simples:
+O ZIP é a receita.
+O compilador é o cozinheiro.
+O arquivo .geode é o bolo pronto.
+
+1) Extraia o GourdyGui_BETA.zip.
+2) Instale/configure o Geode SDK seguindo a documentação oficial:
+   https://docs.geode-sdk.org/
+3) Configure o ambiente de compilação para Android e para a versão de GD compatível (2.2.091).
+4) Abra a pasta do projeto no ambiente de compilação.
+5) Compile/build o projeto.
+6) Se a compilação terminar sem erros, procure o arquivo .geode que o build criou.
+7) Instale esse arquivo usando o instalador/gerenciador do Geode compatível com seu Android.
+
+Se aparecer erro:
+- Tire print ou copie o texto do erro.
+- Envie a mensagem, especialmente as primeiras linhas.
+- Não apague arquivos aleatoriamente.
+
+AVISO:
+Este protótipo ainda não foi compilado nem testado. O código pode precisar de ajustes para a versão específica do SDK e da toolchain Android. O tutorial oficial é a referência para instalação e build.

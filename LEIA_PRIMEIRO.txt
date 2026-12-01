@@ -1,0 +1,41 @@
+GOURDY GUI BETA - TUTORIAL SUPER SIMPLES
+
+IMPORTANTE:
+Este ZIP é o código-fonte. Ele ainda precisa ser compilado para virar .geode.
+Não é só trocar o nome do ZIP.
+
+O que este teste faz:
+- Adiciona um botão "G" no menu principal do Geometry Dash.
+- Ao apertar o botão, abre uma janelinha GourdyGui BETA.
+- Mostra textos de funções futuras.
+
+PASSO 1 - EXTRAIR
+1. Baixe o ZIP.
+2. Abra o aplicativo de arquivos do celular.
+3. Toque no ZIP.
+4. Escolha "Extrair" ou "Descompactar".
+5. Você verá uma pasta chamada GourdyGui_BETA.
+
+PASSO 2 - ENTENDER
+Dentro da pasta:
+- mod.json: ficha de identidade do mod.
+- src/main.cpp: código que desenha o botão e a janela.
+- CMakeLists.txt: instrução de construção.
+- BUILD_TUTORIAL.txt: tutorial para compilar.
+
+PASSO 3 - VIRAR .GEODE
+Para transformar o código em mod instalável, é preciso usar o Geode SDK e uma ferramenta de compilação compatível com Android.
+O processo não é feito dentro do Geometry Dash.
+
+Leia BUILD_TUTORIAL.txt para os próximos passos.
+
+O que ainda não funciona:
+Noclip, StartPos, desbloqueio de ícones/cores, speedhack, RGB e contador real de frame perfects.
+Este é apenas o teste da interface.
+
+CAMINHO ALTERNATIVO: BUILD NA NUVEM (GitHub Actions)
+Foi adicionada a pasta .github/workflows com um arquivo build.yml para tentar compilar no GitHub Actions.
+Você precisará criar um repositório no GitHub e enviar (upload) todos os arquivos desta pasta do projeto.
+Depois, abra a aba Actions, escolha "Build GourdyGui BETA" e aperte "Run workflow".
+Se o build passar, abra a execução e baixe o Artifact chamado GourdyGui-Android64.
+Observação: o workflow usa SDK nightly e o protótipo pode ainda falhar na compilação por incompatibilidades de código/SDK.

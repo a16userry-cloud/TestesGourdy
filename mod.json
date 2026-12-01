@@ -1,0 +1,10 @@
+{
+  "geode": "v6.0.0",
+  "gd": { "android": "2.2091", "win": "2.2091" },
+  "id": "gourdy.gui",
+  "name": "GourdyGui BETA",
+  "version": "v0.1.0",
+  "developer": "Gourdy",
+  "description": "Orange test menu for Geometry Dash 2.2.091.",
+  "tags": ["utility", "interface"]
+}
